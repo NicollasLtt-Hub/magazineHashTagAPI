@@ -1,0 +1,19 @@
+{
+  "name": "projeto-magazinehashtagapi",
+  "version": "1.0.0",
+  "description": "Projeto de API completa com Data Base",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch ."
+  },
+  "author": "Nicollas L.",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "joi": "^18.0.2",
+    "pg": "^8.16.3"
+  }
+}
